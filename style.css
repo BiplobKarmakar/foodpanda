@@ -457,21 +457,15 @@ body {
 
         .inputbox {
             margin-left: 0;
-            /* CRITICAL: Remove that 350px margin */
             width: 100%;
             max-width: 400px;
-            /* Prevents input from being too wide */
             height: 45px;
-            /* Slightly taller for better touch targets */
             padding: 0 15px;
-            /* Add some inner padding for text */
             box-sizing: border-box;
-            /* Ensures padding doesn't break width */
         }
 
         .btn {
             width: 160px;
-            /* Slightly larger button for tablet */
             height: 45px;
         }
 
@@ -479,25 +473,21 @@ body {
     }
 }
 
-/* Mobile Device (max-width:640px) */
+
 /* Mobile Device (max-width:640px) */
 @media only screen and (max-width: 640px) {
     body {
         margin-left: 15px;
-        /* Reduce large body margin for more screen space */
         margin-right: 15px;
     }
 
-    /* Hero Section Adjustments */
     .heroleft h1 {
         font-size: 32px;
-        /* Scale down the large TV title */
         line-height: 1.2;
     }
 
     .heroleft p {
         width: 100%;
-        /* Let text fill the width */
         font-size: 14px;
     }
 
@@ -505,10 +495,8 @@ body {
         font-size: 28px;
     }
 
-    /* Product Cards (Shoes & Backpacks) */
     .cardborder {
         width: 100%;
-        /* Cards should take full width on mobile */
         max-width: 320px;
         height: auto;
         padding-bottom: 20px;
@@ -517,7 +505,6 @@ body {
     .shoesimgAll,
     .BackpackimgAll {
         width: 80%;
-        /* Scale down images to fit mobile cards */
         height: auto;
     }
 
@@ -527,14 +514,11 @@ body {
         margin-bottom: 10px;
     }
 
-    /* Category Boxes */
     .card-title {
         font-size: 40px;
-        /* Scale down the "Watch/Bag/Shoe" text */
         margin-top: 25px;
     }
 
-    /* Newsletter Adjustments */
     #newsletter {
         padding: 40px 10px;
     }
@@ -549,6 +533,5 @@ body {
 
     .inputbox {
         width: 90%;
-        /* Ensure input doesn't hit screen edges */
     }
 }
