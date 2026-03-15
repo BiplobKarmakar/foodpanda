@@ -1,0 +1,554 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+
+    margin-left: 50px;
+}
+
+#HeadSection {
+    width: 100%;
+    max-width: 1128px;
+    margin: auto;
+    height: 84px;
+
+    border-color: red;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#heroSection {
+    width: 100%;
+    max-width: 1128px;
+    margin: auto;
+    height: 455px;
+    background-color: #FEEAE9;
+
+    display: flex;
+}
+
+.heroleft {
+    width: 560px;
+    height: 314px;
+    margin: 30px 20px 30px 20px;
+}
+
+.heroleft h1 {
+
+    font-size: 56px;
+    font-weight: bold;
+    color: #1F1F1F;
+}
+
+.heroleft p {
+
+    width: 456px;
+    height: 97px;
+
+    font-size: 16;
+    font-weight: normal;
+    color: #4E4E4E;
+    line-height: 26px;
+}
+
+.heroleft h2 {
+
+    font-size: 41;
+    font-weight: 500;
+    color: #FF136F;
+}
+
+.btn {
+    width: 140px;
+    height: 35px;
+    background-color: #FF136F;
+    color: #FFFFFF;
+}
+
+.btnround {
+    border-radius: 5px;
+}
+
+.heroright {
+    width: 402px;
+    height: 378px;
+    margin-top: 20px;
+}
+
+#categoryid {
+    width: 100%;
+    max-width: 1128px;
+    margin: auto;
+    height: 198px;
+
+}
+
+.categorytitle {
+    font-size: 36;
+    font-weight: 600;
+    color: #1F1F1F;
+
+}
+
+.card-watch {
+
+    background-color: orange;
+    width: 100%;
+    max-width: 359px;
+    height: 120px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+
+.card-image {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.card-title {
+    font-size: 72;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-top: 40px;
+}
+
+.card-bag {
+
+    background-color: #be1067;
+    width: 100%;
+    max-width: 359px;
+    height: 120px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.card-shoe {
+
+    background-color: blue;
+    width: 100%;
+    max-width: 359px;
+    height: 120px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+
+
+}
+
+#categoryid {
+    width: 100%;
+    max-width: 1128px;
+    margin: auto;
+
+    height: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.cardborder {
+    border-radius: 16px;
+    /* Rounded corners */
+    border: 2px solid #e0e0e0;
+    /* Optional border */
+    overflow: hidden;
+}
+
+.cardshoeleft {
+    width: 360px;
+    height: 496px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cardshoemiddle {
+    width: 360px;
+    height: 496px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cardshoeEnd {
+    width: 360px;
+    height: 496px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.shoesimgAll {
+    width: 300px;
+    height: 200px;
+
+}
+
+.shoetextArea {
+    width: 307px;
+    height: 224px;
+}
+
+.shoetitle {
+    font-size: 30;
+    font-weight: 600;
+    color: #1F1F1F;
+    margin-bottom: 30px;
+}
+
+.shoeAd {
+    font-size: 16;
+    font-weight: 400;
+    color: #4E4E4E;
+}
+
+.price {
+    font-size: 24;
+    font-weight: 600;
+    color: #000000;
+}
+
+.buybutton {
+    background-color: #000000;
+    color: white;
+    width: 168px;
+    height: 52px;
+    border-radius: 10px;
+}
+
+.shoescardAll {
+    display: flex;
+    gap: 10px;
+}
+
+#shoesid,
+#Backpackid {
+    height: auto;
+    margin-bottom: 50px;
+    /* Adds space before the next section */
+}
+
+.cardBackpackleft {
+    width: 360px;
+    height: 530px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cardBackpackmiddle {
+    width: 360px;
+    height: 530px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cardBackpackEnd {
+    width: 360px;
+    height: 530px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.BackpackcardAll {
+    display: flex;
+    gap: 10px;
+}
+
+.Backpacktitle {
+    font-size: 30;
+    font-weight: 600;
+    color: #1F1F1F;
+}
+
+.BackpackAd {
+    font-size: 16;
+    font-weight: 400;
+    color: #4E4E4E;
+}
+
+#newsletter {
+    width: 100%;
+    max-width: 1128px;
+    margin: auto;
+    height: 455px;
+    background-color: #FFF2F1;
+
+}
+
+.titlenewsletter {
+    font-size: 30;
+    font-weight: 600;
+    color: #1F1F1F;
+}
+
+.newsletterTxt {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.msgnewsletter {
+    font-size: 16;
+    font-weight: 600;
+    color: #707070;
+
+}
+
+
+
+.inputbox {
+    width: 300px;
+    height: 30px;
+    margin-left: 350px;
+}
+
+/* Laptop Device  (max-width:1200px) */
+
+@media only screen and (max-width: 1200px) {
+    .heroleft h1 {
+
+        font-size: 45;
+        font-weight: bold;
+        color: #1F1F1F;
+    }
+
+}
+
+/* Tablet Device (max-width:992px) */
+@media only screen and (max-width: 992px) {
+
+    #categoryid,
+    .shoescardAll,
+    .BackpackcardAll {
+        flex-direction: column;
+        align-items: center;
+        /* Centers the cards horizontally */
+        height: auto;
+        /* Ensures the container grows with the stack */
+    }
+
+    .card-watch,
+    .card-bag,
+    .card-shoe {
+        margin-bottom: 20px;
+        /* Adds space between the stacked cards */
+    }
+
+    .heroleft {
+        width: 100%;
+        text-align: center;
+    }
+
+    #heroSection {
+        flex-direction: column;
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    /* Tablet Device (max-width:992px) */
+    @media only screen and (max-width: 992px) {
+
+
+
+        #newsletter {
+            height: auto;
+            /* Allow container to grow with content */
+            padding: 60px 20px;
+            /* Add internal spacing instead of fixed height */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* Center everything horizontally */
+            justify-content: center;
+        }
+
+        .newsletterTxt {
+            margin-top: 0;
+            /* Remove the large top margin */
+            margin-bottom: 20px;
+            /* Add space before the input box */
+        }
+
+        .newsletterTxtboxbtn {
+            display: flex;
+            flex-direction: column;
+            /* Stack input and button vertically */
+            align-items: center;
+            width: 100%;
+            gap: 15px;
+            /* Space between input and button */
+        }
+
+        .inputbox {
+            margin-left: 0;
+            /* CRITICAL: Remove that 350px margin */
+            width: 100%;
+            max-width: 400px;
+            /* Prevents input from being too wide */
+            height: 45px;
+            /* Slightly taller for better touch targets */
+            padding: 0 15px;
+            /* Add some inner padding for text */
+            box-sizing: border-box;
+            /* Ensures padding doesn't break width */
+        }
+
+        .btn {
+            width: 160px;
+            /* Slightly larger button for tablet */
+            height: 45px;
+        }
+
+        #newsletter {
+            height: auto;
+            /* Allow container to grow with content */
+            padding: 60px 20px;
+            /* Add internal spacing instead of fixed height */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* Center everything horizontally */
+            justify-content: center;
+        }
+
+        .newsletterTxt {
+            margin-top: 0;
+            /* Remove the large top margin */
+            margin-bottom: 20px;
+            /* Add space before the input box */
+        }
+
+        .newsletterTxtboxbtn {
+            display: flex;
+            flex-direction: column;
+            /* Stack input and button vertically */
+            align-items: center;
+            width: 100%;
+            gap: 15px;
+            /* Space between input and button */
+        }
+
+        .inputbox {
+            margin-left: 0;
+            /* CRITICAL: Remove that 350px margin */
+            width: 100%;
+            max-width: 400px;
+            /* Prevents input from being too wide */
+            height: 45px;
+            /* Slightly taller for better touch targets */
+            padding: 0 15px;
+            /* Add some inner padding for text */
+            box-sizing: border-box;
+            /* Ensures padding doesn't break width */
+        }
+
+        .btn {
+            width: 160px;
+            /* Slightly larger button for tablet */
+            height: 45px;
+        }
+
+
+    }
+}
+
+/* Mobile Device (max-width:640px) */
+/* Mobile Device (max-width:640px) */
+@media only screen and (max-width: 640px) {
+    body {
+        margin-left: 15px;
+        /* Reduce large body margin for more screen space */
+        margin-right: 15px;
+    }
+
+    /* Hero Section Adjustments */
+    .heroleft h1 {
+        font-size: 32px;
+        /* Scale down the large TV title */
+        line-height: 1.2;
+    }
+
+    .heroleft p {
+        width: 100%;
+        /* Let text fill the width */
+        font-size: 14px;
+    }
+
+    .heroleft h2 {
+        font-size: 28px;
+    }
+
+    /* Product Cards (Shoes & Backpacks) */
+    .cardborder {
+        width: 100%;
+        /* Cards should take full width on mobile */
+        max-width: 320px;
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .shoesimgAll,
+    .BackpackimgAll {
+        width: 80%;
+        /* Scale down images to fit mobile cards */
+        height: auto;
+    }
+
+    .shoetitle,
+    .Backpacktitle {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    /* Category Boxes */
+    .card-title {
+        font-size: 40px;
+        /* Scale down the "Watch/Bag/Shoe" text */
+        margin-top: 25px;
+    }
+
+    /* Newsletter Adjustments */
+    #newsletter {
+        padding: 40px 10px;
+    }
+
+    .titlenewsletter {
+        font-size: 24px;
+    }
+
+    .msgnewsletter {
+        font-size: 14px;
+    }
+
+    .inputbox {
+        width: 90%;
+        /* Ensure input doesn't hit screen edges */
+    }
+}
